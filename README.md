@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Apotea Product API](#apotea-product-api) | `/v2/apotea/product` | 2 | One product on apotea.se. query is the full product URL. Prices stay in SEK. Alvedon 500 mg 20 tablets is 34 kr, brand Alvedon, sku 5212, availability Fler än 100 st i lager. |
-| [Apotea Search API](#apotea-search-api) | `/v2/apotea/search` | 2 | Search apotea.se. query is a keyword such as alvedon, or a full search URL. Prices stay in SEK. |
+| [Apotea Product API](#apotea-product-api) | `/v2/apotea/product` | 200 | One product on apotea.se. query is the full product URL. Prices stay in SEK. Alvedon 500 mg 20 tablets is 34 kr, brand Alvedon, sku 5212, availability Fler än 100 st i lager. |
+| [Apotea Search API](#apotea-search-api) | `/v2/apotea/search` | 200 | Search apotea.se. query is a keyword such as alvedon, or a full search URL. Prices stay in SEK. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One product on apotea.se. query is the full product URL. Prices stay in SEK. Alvedon 500 mg 20 tablets is 34 kr, brand Alvedon, sku 5212, availability Fler än 100 st i lager.
 
-`GET | POST https://api.piloterr.com/v2/apotea/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/apotea/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -167,7 +167,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search apotea.se. query is a keyword such as alvedon, or a full search URL. Prices stay in SEK.
 
-`GET | POST https://api.piloterr.com/v2/apotea/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/apotea/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -334,7 +334,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/apotea/product` **2**, `/v2/apotea/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/apotea/product` **200**, `/v2/apotea/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Apotea API return?
 
